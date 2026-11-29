@@ -9,6 +9,16 @@ Insertion sort builds a sorted array one element at a time. It is efficient for 
 - **Space complexity:** O(1)
 - **Stable:** Yes
 
+
+## Merge Sort
+
+Merge sort recursively divides an array into smaller halves, sorts them, and merges the sorted halves. It provides consistent performance for large datasets.
+
+- **Time complexity:** O(n log n) best, average, and worst case
+- **Space complexity:** O(n)
+- **Stable:** Yes
+
+ 
 ## Usage
 
 ```java
